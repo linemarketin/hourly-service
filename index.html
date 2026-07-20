@@ -5,22 +5,53 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="google-site-verification" content="your-verification-code" />
 
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18335704675">
+    </script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'AW-18335704675');
+    </script>
+
+    <!-- Event snippet for نقرة صادرة إلى الخارج conversion page -->
+    <script>
+        function gtag_report_conversion(url) {
+            var callback = function() {
+                if (typeof(url) != 'undefined') {
+                    window.location = url;
+                }
+            };
+            gtag('event', 'conversion', {
+                'send_to': 'AW-18335704675/MefLCKrCydMcEOPMkqdE',
+                'value': 1.0,
+                'currency': 'USD',
+                'event_callback': callback
+            });
+            return false;
+        }
+    </script>
+
     <!-- Structured Data for Cleaning Services -->
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "HomeServices",
-        "name": "خدمات التنظيف المنزلية – عمالة مدربة – شركة موثقة",
-        "description": "✅ أفضل خدمات التنظيف المنزلية في الكويت – تنظيف مطبخ، حمام، كنب، سجاد، غسيل أرضيات – خدمة بالساعات – عمالة مدربة – شركة موثقة",
-        "telephone": "+96560446934",
-        "areaServed": "Kuwait",
-        "serviceType": "تنظيف منزلي, تنظيف مطبخ, تنظيف حمام, تنظيف كنب, تنظيف سجاد, غسيل أرضيات, عمالة منزلية مدربة",
-        "address": {
-            "@type": "PostalAddress",
-            "addressCountry": "Kuwait"
-        },
-        "openingHours": "Mo-Su 00:00-23:59"
-    }
+        {
+            "@context": "https://schema.org",
+            "@type": "HomeServices",
+            "name": "خدمات التنظيف المنزلية – عمالة مدربة – شركة موثقة",
+            "description": "✅ أفضل خدمات التنظيف المنزلية في الكويت – تنظيف مطبخ، حمام، كنب، سجاد، غسيل أرضيات – خدمة بالساعات – عمالة مدربة – شركة موثقة",
+            "telephone": "+96560446934",
+            "areaServed": "Kuwait",
+            "serviceType": "تنظيف منزلي, تنظيف مطبخ, تنظيف حمام, تنظيف كنب, تنظيف سجاد, غسيل أرضيات, عمالة منزلية مدربة",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "Kuwait"
+            },
+            "openingHours": "Mo-Su 00:00-23:59"
+        }
     </script>
 
     <title>خدمات التنظيف المنزلية – عمالة مدربة – شركة موثقة – تنظيف بالساعات | 60446934</title>
@@ -48,8 +79,8 @@
             --text-muted: #4a4a4a;
             --call-green: #00c853;
             --whatsapp-green: #25D366;
-            --shadow-light: 0 4px 20px rgba(0,0,0,0.06);
-            --shadow-hover: 0 12px 40px rgba(0,0,0,0.10);
+            --shadow-light: 0 4px 20px rgba(0, 0, 0, 0.06);
+            --shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.10);
             --border-light: #e0e4e8;
         }
 
@@ -74,7 +105,7 @@
             font-weight: 900;
             font-size: 1rem;
             border-bottom: 3px solid var(--accent-blue);
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
             letter-spacing: 0.5px;
         }
 
@@ -86,8 +117,12 @@
         }
 
         @keyframes scroll {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-100%); }
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-100%);
+            }
         }
 
         .navbar {
@@ -96,7 +131,7 @@
             position: sticky;
             top: 0;
             z-index: 1000;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -168,8 +203,12 @@
         }
 
         @keyframes floatPests {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
         }
 
         .hero::after {
@@ -182,7 +221,9 @@
             background: radial-gradient(circle at 30% 50%, rgba(44, 116, 179, 0.04), transparent 70%);
         }
 
-        .hero h1, .hero p, .hero-buttons {
+        .hero h1,
+        .hero p,
+        .hero-buttons {
             position: relative;
             z-index: 2;
         }
@@ -280,7 +321,7 @@
             font-size: 1.1rem;
             position: relative;
             z-index: 2;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
         }
 
         .services {
@@ -698,7 +739,7 @@
             border-radius: 60px;
             font-size: 0.9rem;
             transition: all 0.3s;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
         }
 
         .service-tag:hover {
@@ -830,7 +871,7 @@
 
     <nav class="navbar">
         <div class="logo"><i class="fas fa-broom"></i> تنظيف – عمالة مدربة – شركة موثقة</div>
-        <div class="phone-display" onclick="makePhoneCall('60446934')">
+        <div class="phone-display" onclick="return gtag_report_conversion('tel:+96560446934');">
             <i class="fas fa-phone-alt"></i> 60446934
         </div>
     </nav>
@@ -842,11 +883,11 @@
         <h1>🧼 <span>خدمات التنظيف المنزلية</span> – عمالة مدربة – شركة موثقة – بالساعات</h1>
         <p>✅ أفضل خدمات التنظيف المنزلية في الكويت – عمالة مدربة، شركة موثقة، تنظيف مطبخ، حمام، كنب، سجاد، غسيل أرضيات – خدمة بالساعات بجودة عالية وأسعار تنافسية</p>
         <div class="hero-buttons">
-            <button class="hero-btn secondary-btn" onclick="makePhoneCall('60446934')">
+            <button class="hero-btn secondary-btn" onclick="return gtag_report_conversion('tel:+96560446934');">
                 <i class="fas fa-phone-volume"></i>
                 اطلب خدمة التنظيف فوراً
             </button>
-            <button class="hero-btn whatsapp-btn" onclick="trackWhatsAppClick('https://wa.me/96560446934')">
+            <button class="hero-btn whatsapp-btn" onclick="return gtag_report_conversion('https://wa.me/96560446934');">
                 <i class="fab fa-whatsapp"></i>
                 واتساب فوري
             </button>
@@ -921,19 +962,19 @@
                 <h3 class="package-title">باقة التنظيف الأساسية</h3>
                 <div class="package-price">تنظيف مطبخ + حمام</div>
                 <ul class="package-features"><li>تنظيف شامل للمطبخ</li><li>تعقيم الحمامات</li><li>إزالة الأوساخ</li><li>خدمة ساعتين</li></ul>
-                <button class="package-btn" onclick="makePhoneCall('60446934')">اطلب الخدمة</button>
+                <button class="package-btn" onclick="return gtag_report_conversion('tel:+96560446934');">اطلب الخدمة</button>
             </div>
             <div class="package-card">
                 <h3 class="package-title">باقة الكنب والسجاد</h3>
                 <div class="package-price">تنظيف كنب + سجاد</div>
                 <ul class="package-features"><li>تنظيف كنب بالبخار</li><li>غسيل سجاد احترافي</li><li>إزالة البقع</li><li>ضمان 3 أشهر</li></ul>
-                <button class="package-btn" onclick="makePhoneCall('60446934')">اطلب الخدمة</button>
+                <button class="package-btn" onclick="return gtag_report_conversion('tel:+96560446934');">اطلب الخدمة</button>
             </div>
             <div class="package-card">
                 <h3 class="package-title">باقة التنظيف الشاملة</h3>
                 <div class="package-price">منزل كامل + أرضيات</div>
                 <ul class="package-features"><li>تنظيف جميع الغرف</li><li>غسيل أرضيات</li><li>تنظيف مطبخ وحمام</li><li>خدمة 6 ساعات</li></ul>
-                <button class="package-btn" onclick="makePhoneCall('60446934')">اطلب الخدمة</button>
+                <button class="package-btn" onclick="return gtag_report_conversion('tel:+96560446934');">اطلب الخدمة</button>
             </div>
         </div>
     </section>
@@ -971,7 +1012,7 @@
         </div>
         <div class="contact-info">
             <i class="fas fa-phone-alt"></i> <strong>رقم خدمة التنظيف: 60446934</strong><br>
-            <i class="fab fa-whatsapp"></i> واتساب 24 ساعة: <strong onclick="trackWhatsAppClick('https://wa.me/96560446934')" style="cursor:pointer;">60446934</strong><br>
+            <i class="fab fa-whatsapp"></i> واتساب 24 ساعة: <strong onclick="return gtag_report_conversion('https://wa.me/96560446934');" style="cursor:pointer;">60446934</strong><br>
             <i class="fas fa-map-marker-alt"></i> نغطي جميع مناطق الكويت: السالمية، حولي، الفروانية، العاصمة، الجهراء، مبارك الكبير، الأحمدي<br>
             <i class="fas fa-shield-alt"></i> شركة موثقة | عمالة مدربة | خدمة بالساعات | ضمان الجودة
         </div>
@@ -995,37 +1036,19 @@
     </div>
 
     <div class="floating-btns">
-        <button class="floating-btn" onclick="makePhoneCall('60446934')"><i class="fas fa-phone"></i> اتصل الآن</button>
-        <button class="floating-btn floating-whatsapp" onclick="trackWhatsAppClick('https://wa.me/96560446934')"><i class="fab fa-whatsapp"></i> واتساب</button>
+        <button class="floating-btn" onclick="return gtag_report_conversion('tel:+96560446934');"><i class="fas fa-phone"></i> اتصل الآن</button>
+        <button class="floating-btn floating-whatsapp" onclick="return gtag_report_conversion('https://wa.me/96560446934');"><i class="fab fa-whatsapp"></i> واتساب</button>
     </div>
 
     <div class="simple-footer">
         <p>🧹 خدمة التنظيف المنزلية – عمالة مدربة – شركة موثقة – تنظيف مطبخ – تنظيف حمام – تنظيف كنب – تنظيف سجاد – غسيل أرضيات – خدمة بالساعات</p>
-        <div class="footer-phone" onclick="makePhoneCall('60446934')"><i class="fas fa-phone"></i> 60446934</div>
+        <div class="footer-phone" onclick="return gtag_report_conversion('tel:+96560446934');"><i class="fas fa-phone"></i> 60446934</div>
         <p>شركة موثقة – ضمان الجودة – أسعار مناسبة – تغطية جميع مناطق الكويت</p>
         <p>جميع الحقوق محفوظة © 2026 | خدمات التنظيف المنزلية – رقم 60446934</p>
     </div>
 
     <script>
-        function makePhoneCall(phoneNumber) {
-            var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
-            if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
-                if (cleanNumber.startsWith('965')) {
-                    cleanNumber = '+' + cleanNumber;
-                } else {
-                    cleanNumber = '+965' + cleanNumber;
-                }
-            }
-            var telUrl = 'tel:' + cleanNumber;
-            window.location.href = telUrl;
-            return false;
-        }
-
-        function trackWhatsAppClick(url) {
-            window.open(url, '_blank');
-            return false;
-        }
-
+        // Clean contact form handler (no tracking)
         document.getElementById('contactForm').addEventListener('submit', function(e) {
             e.preventDefault();
             alert('شكراً لتواصلكم مع خدمة التنظيف المنزلية! سيتم الاتصال بكم فوراً لمناقشة طلبكم.');
